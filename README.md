@@ -34,9 +34,3 @@ The CNN uses three convolutional blocks with ReLU activation and max pooling, fo
 ## Repository Contents
 - `RBIF_125_Assignment5.ipynb`: Completed Google Colab notebook.
 - `README.md`: Project documentation.
-
-## Model Evaluation and Interpretation
-
-The model achieved a recall of 99.49%, indicating that it identified nearly all pneumonia-positive images in the test dataset. Precision was 79.67%, suggesting that some normal images were incorrectly classified as pneumonia.
-
-These results demonstrate the importance of evaluating classification models using multiple performance metrics rather than accuracy alone.
